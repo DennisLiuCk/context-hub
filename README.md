@@ -95,6 +95,10 @@ Anyone can contribute docs and skills — API providers, framework authors, and 
 
 Agent feedback (up/down ratings from real usage) flows back to authors, helping surface what needs fixing and improving overall quality over time.
 
+## 中文文件 / Chinese Documentation
+
+[繁體中文文件](docs/zh/README.md)
+
 ## License
 
 [MIT](LICENSE)
